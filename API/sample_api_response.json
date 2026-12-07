@@ -1,0 +1,14 @@
+[
+    {
+        "userId": 1,
+        "id": 1,
+        "title": "Example post title",
+        "body": "This is an illustrative sample showing the structure of a post returned by the JSONPlaceholder API."
+    },
+    {
+        "userId": 1,
+        "id": 2,
+        "title": "Another example post",
+        "body": "The live API response may contain different text. Run fetch_posts.py to retrieve current sample data."
+    }
+]
